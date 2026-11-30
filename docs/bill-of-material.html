@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Satellite Wi-Fi Desk Clock (ESP32-C3) - remix of OrbitClock — Bill of Material</title>
+  <style>
+    :root { color-scheme: light; --ink:#10141a; --muted:#647080; --line:#d7dce3; --soft:#f5f7fa; --dark:#0f1724; --accent:#d95f21; --link:#0645ad; }
+    body { margin:0; font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif; color:var(--ink); background:#fff; }
+    header { background:linear-gradient(135deg,#0b0f16,#182334); color:white; padding:2.5rem min(7vw,5rem); }
+    header p { margin:.3rem 0 0; color:#cbd5e1; }
+    main { max-width:1180px; margin:0 auto; padding:2rem min(4vw,2rem) 4rem; }
+    h1 { margin:0; font-size:clamp(2rem,5vw,4rem); letter-spacing:-.04em; }
+    h2 { margin:2rem 0 .75rem; font-size:1.2rem; text-transform:uppercase; letter-spacing:.06em; color:var(--dark); }
+    h2 span { color:var(--muted); font-weight:500; text-transform:none; letter-spacing:0; }
+    .meta { display:flex; gap:1rem; flex-wrap:wrap; margin-top:1rem; }
+    .meta a, .meta span { color:white; border:1px solid rgba(255,255,255,.25); border-radius:999px; padding:.45rem .75rem; text-decoration:none; }
+    .summary { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1rem; margin:1.25rem 0 2rem; }
+    .card { background:var(--soft); border:1px solid var(--line); border-radius:14px; padding:1rem; }
+    .card strong { display:block; font-size:1.8rem; }
+    table { width:100%; border-collapse:collapse; border:1px solid var(--line); }
+    th, td { padding:.7rem .8rem; border-bottom:1px solid var(--line); vertical-align:top; text-align:left; }
+    th { background:#eef2f6; font-size:.82rem; text-transform:uppercase; letter-spacing:.05em; color:#384252; }
+    tr:nth-child(even) td { background:#fbfcfd; }
+    .qty { white-space:nowrap; font-weight:700; width:5rem; }
+    a { color:var(--link); }
+    .primary-link { font-weight:700; color:#a44416; }
+    .muted, .empty { color:var(--muted); }
+    footer { border-top:1px solid var(--line); color:var(--muted); margin-top:2rem; padding-top:1rem; font-size:.9rem; }
+    @media print { header { color:#000; background:#fff; border-bottom:2px solid #000; } .meta a, .meta span { color:#000; border-color:#999; } a { color:#000; } }
+    .more ul { columns:3 220px; padding-left:1.2rem; } .more li { margin:.3rem 0; }
+  </style>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const refHost = (() => {
+        try { return document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : ''; } catch (_) { return ''; }
+      })();
+      const inferredSource = params.get('utm_source') || params.get('src') ||
+        (refHost.includes('printables') ? 'printables' :
+         refHost.includes('makerworld') ? 'makerworld' :
+         refHost.includes('thingiverse') ? 'thingiverse' :
+         refHost.includes('github') ? 'github' : 'direct');
+      const campaign = params.get('utm_campaign') || "orbitclock-iot-environmental-clock";
+      document.querySelectorAll('a[data-affiliate-link="1"]').forEach((a) => {
+        try {
+          const u = new URL(a.href, window.location.href);
+          if (!u.searchParams.has('utm_source')) u.searchParams.set('utm_source', inferredSource);
+          if (!u.searchParams.has('utm_medium')) u.searchParams.set('utm_medium', 'bom_page');
+          if (!u.searchParams.has('utm_campaign')) u.searchParams.set('utm_campaign', campaign);
+          if (!u.searchParams.has('utm_content')) u.searchParams.set('utm_content', a.dataset.affiliateProvider || 'affiliate');
+          a.href = u.toString();
+          a.rel = 'noopener sponsored nofollow';
+          a.target = '_blank';
+        } catch (_) {}
+      });
+    });
+  </script>
+</head>
+<body>
+  <header>
+    <p>Bill of Material</p>
+    <h1>Satellite Wi-Fi Desk Clock (ESP32-C3) - remix of OrbitClock</h1>
+    <p>Clickable browser version for ordering and build planning.</p>
+    <div class="meta"><span>Revision 2026-11-19</span><span>6 rows</span><a href="https://www.printables.com/model/1922693-satellite-wi-fi-desk-clock-esp32-c3-remix-of-orbit">Open 3D model listing</a></div>
+  </header>
+  <main>
+    <div class="summary">
+      <div class="card"><span>Rows</span><strong>6</strong></div>
+      <div class="card"><span>Total quantity</span><strong>6</strong></div>
+      <div class="card"><span>Updated</span><strong>2026-11-30</strong></div>
+    </div>
+    <section class="category"><h2>Electronics <span>2 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>0.91 inch SSD1306 OLED, 128x32, I2C, 4-pin</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/s/fwx308cRD9Eny963e3KDdYxyIpNj8TXVr7saiF9Um5rMUg1kZtJALLnfa2LNXtiVgnxdD8Og6MmvwBoxhnSYQGM6r0c08U4TfX8DFGo7vviCuu3q62Q60OAhRZcqm3G8PtwM69xY7TOEWRrvulP5ukZQ4uQbBBtaVsdr6EffAqVmp3O5GyUANU2DoA3dJufNhDfh7KOlLgKIvRVhDxRESHLmea6fTE26gLUqKEUuuizJiLENrCbax94DZHDu8WhaXMN8fDE1HOLt4j1KZUcj471WKjwUetmKqCDemLAiy5b69oKqnJvrirbMP4d74zwXN96icuN1n4QNwpyCgKais5XctoC7YwwTBGLO97yQbhQaajTYogKQNQdQyXj8u2UhTsL4FhE8B3Lr4GYUXvHIheuGrvqIU4992ZGk2XuJ5ap2ydZKhoMqiPTCP2CmsCdcdVOZGWIPUKAeNLwmW5M3D5AKIZqg8vfDDXnPRyEeOLp6FMPRupa69Vuq2DM8NDVppPpEA8Nv5UkupU4G7YEl0Kkq28mryoKLmC5IvNx15lhHqtHKG3UxVvWDOZD1himMCd89ERcK78153Vd4FMCfHRlv59gafH7fHps0pxgElc7d7EC37B6yVrbQBDS81LPl9ZdLMcmOZt1r9Tg0BLR9OPVTg4YJCB0gCcVGKQGbGHIUBiNRfxTucaagQZT3oqBogb6FrXNoCb70VeTeVrayHuJvXDkZk4QtLW12KnH8cC0CYGSAd3iMtMJACGrHsbMujIawL5fRMNq7BHFlOFRIU3N9YTiqfkuDsKw0HGt1BVZFtcwfNoVJGhaFJoVUai6BruG0kWLUAmZfRyG33c8j52z874ussLIQ6PZbJfKWOG0aTLMBLG0xg0gQrBe9TLCWCHjZrgSq37xAyabhzbh8L6dCHGkz2QT0LCLvKArHndWUpYuSn7V4e7DtHZJX0Pk9mZeygpKrSJwzpT49Fd">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/IrOB">Amazon / Geniuslink</a></td><td>I2C address 0x3C; mounted on its side behind the window.</td></tr>
+<tr><td class="qty">1</td><td><strong>SHTC3 temperature and humidity sensor module (I2C)</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4FEOvZLfyDHVBj0VSTs56EIZQkMWfmd3gnOBYtvoIBOoXgev20dMeANr1oW1iWTGWbltf3W1EZvRFdMe0OHMY8jcR8xUH7SriDxYkHCjG1M9Z6tKzRw24p7dD0QzcwaE22tyCCAuXjisQkItF0ERn3dtPXXQ6vw7zR7SWkCQHTd6Sp3Ej8ZZ23lY1ixap6nWT9yp0x3RY9ndQLjuIeLPgngwxyxIPSOGaqfLWgHNVMZ8PnOPQI3cWsLcWhrtQ9i7QXG6zQuiiHJdaIM9nSGhdcVmBa5xcUEVr5CxVfhnGfvalHMWnZ6kyQnwgzqHmBmlziG7H8HJS1M3KyiIUOIiAxsKqjXPO3tdpoYAL0275pXqBraYcQq9msUtHbjLDnWf7BloAYyN5xYdSbr8o8n0ViHzd7HW5uiAupoEcN7EuusWvMeRhCHsKCLGoCLbYfAM6RkCCVIN7ZIETGi3bwRaSAiCWK7xOaFmRsUNXbWk136S3YjWAy6rk15JNyhsYQl66feaqR8Ox2X2ZrO9bOCg4vx9lZkhJ4pqaIEiPAmGfqLPadBwQnt29acZERTzVp4gXgWOB9v7eOX3cxEZfht7EjmN9X1mIGgrFCVAK9dDix1Dir4kSG7rSdc6kkCvqu9pzdRT6VPQnAdNhRPudpfLn0akwaRLhueFB21uUR1Z2U8ifdUaSFZ5sGSmQq2rV39FSaXNvY2PaVkNJ">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/Z5QQW5F">Amazon / Geniuslink</a></td><td>Adafruit SHTC3 library, address 0x70.</td></tr></tbody></table></section><section class="category"><h2>Power <span>1 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>3.7 V LiPo cell, 400 mAh (303035 size or smaller)</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3c090zr?SearchText=3.7V+LiPo+400mAh+303035">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/xQWoKA">Amazon / Geniuslink</a></td><td>Soldered to the Beetle battery pads; check polarity.</td></tr></tbody></table></section><section class="category"><h2>Wiring <span>1 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>Silicone hookup wire, 30 AWG</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVZbL8vEfJ3tJlNUbtUBFVzraMcbJHmwYiI88JQ3cL16hc77p88uJMHhgMMOFYDfv4PXpTtFf1YilpsNijX7bFu60FfkFXUwUD5ebF7YbI61e5lYDdbkK1ifypQrYjO7rZEzetV5A1RXwkmfCsTgPGi6x1wzeKUpWV9JNPOfJv3firKKnD7GGjABwfueWGoSY3DQKOfZrPXxotMTZTrSA2YmObGZcto51UsiN4GrKlFO0T4QWymLWnRncu1zoMBziom2UnHLIrvtbpnmeDnw4uhJUkyFCZ86z3B0EJ2LP2IlOU94waLzZlrBnqOnsNJsXEXt8ihk28keTAWYhtzWhHPBOPDykLT1hkuILTIEBs414Lgd9xzkBwzgkTPj8PIwT2e4ml6pYUxJCaqpOfST5hyJTj4M81FPXw2uSMuO3HXdjvtOZ0zDakBLWPpMQVYajlTNhVImEx8bokYAgQexLfwjRsOh8datSaRtloyVYClANIsGfbU0iuhZUJYGSXvnbn9OgFuNbdWOe82igWNWHxKTqqmOGqZWgeGgxmd0iubmw33rcyByjYZj81SRQKXDRbpihtHA05RUxJUq7BlPHrjAlIL7o5cNbMXsel0plmmJ6ju2mY94Tzg7IYlLN1yBfnOUWE5x8zAGiQLACDDhz5iEzagQFfJzpzi2Z1PmqASR2YTZE2kN9">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/Xf2FR">Amazon / Geniuslink</a></td><td>Short I2C and power leads inside the housing.</td></tr></tbody></table></section><section class="category"><h2>Tools <span>1 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>USB-C data cable (flashing and charging)</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVZeSRBeumqwMcEtA68pSkEyOgNX6AyuRs1US09OeaNEcBfNtcbi5wpAwvlVGrLJAYwli1yp7dFrVDHDVkbnsjJEEpaLfjZNfqbIF9eioEuzHqMD4nyi2i6sbzi5kdkZ1etWG42SLlLpohT8gOtxXV4qGOhCmys8T2dps1ChZEpZwEJchE24cbGPcEX47FsmdECCFb6bWb2jnnb2st644eyHPQEMYnsdJnhYK9QcV1538UnsnHgBUFppwvFFDPLryEJXkKcpCegvgTDCYF0S2jboQGtCo6YTmJYbBsYTYhsSzkisksbkJMd5FO6H1l1AebTCdHkAfJbipyoBpdRbHZvoExtHGFUzX9NktDDUjBLfA3pMIBrAmFJXQHLTEeLYyokGJDkjiWraACkjuV0gw746tknTGJCtGpObjBRhLy3HBUmtkQ6AdO77ygURezsyaInBoh0LZMBeiAe4LOzqRaQ6wVh7qXNjcjlbP7mAac1EZ0qV2mtN5aoEnC0BcNpr11G9Os6e3xG06fvEvbYoeLepdG366OzCzifAcx1TYw2UKEANnwM6nQe6gbZyVqrk7S9cOq49NgSpOfksAV1h38p4PvaV6GKDzFO5VRVjz2aPQXY1NMU8t2xHLbDAsTYWTQ6anlEyhaX67pcVaxyY1H4DHvjBvNpXOzFhBgdFzXmTdPoABiguT">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/tAUTt1">Amazon / Geniuslink</a></td><td></td></tr></tbody></table></section><section class="category"><h2>Consumables <span>1 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>PLA filament 1.75 mm, 1 kg</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kZEJNvQpYTVCLLhJ1vz3aVCgODlo0Rz9XMHqSdxKmkwy8Y9IrL0Vzlf5ZpTtnYCSnply7SS0wT12h7CzVvP4J44Fe1nZmC2vfdjIjD6drrKKopVmeRYwEj7rkTwUZSLlUo0U0bSQFM9iz1SV4iFOJ6OjGQaIgGBCNtz2RArM0gtjgP4bWr8APZbFUYGj3OEPoEsdjCBCGMEznmlYCrBLtjBcbDNyJopmg10HxlePEZQtjmycsQDO6ocoyzvJP4vcAZXmjkYZxKr29pKjMCHyh4O5CrUkrGCMWow5gjRMDWo9UueggFsdLpOz33TynU5fthW6tHJPyyVFah88oCPSQiz7NUDd4OMBjg9PD9SCE0a6ZBJKiy9WtzIA1bCgNIJy3nAkIGRyI0YeKqrjccvtFFh6KBynzCJfdKdJKo8gnuyP3qSxXIGDte5Q90pZzbhD1aSoiHZzpwrGjaXlGx9vSWHel4023nTa7U7T2ipbWuFJLKfCu90xQ0zqgYoHmhdTBi3JE9UdEq2R9uImyLdxvI0fCGGy1Pnco88kwKJukdRLT987SIanpPAZE2WFAQglDhBmGqSSnXMfCD0vSrELM0petWgcbTnsiofzTsNY516sQlkAVcz6ZfZtnOPAqXzZSDTRXCms55ZUcbupHXOfiEO5XZAnSaLcXD7RTIviCzlBV8G9EbN1qpghcuBr8jJsyQ0O2kxYteW2k">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/Y9o6">Amazon / Geniuslink</a></td><td>Housing, cover and legs; printed parts are model files, not purchase rows.</td></tr></tbody></table></section>
+<section class="more"><h2>More projects <span>Bill of Material pages</span></h2><ul><li><a href="https://toolknox.github.io/hawkridge-bitclock-eink-desk-clock/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=orbitclock-iot-environmental-clock">bitclock E-Ink Desk Clock and Air Monitor (ESP32-S3) - remix</a></li><li><a href="https://toolknox.github.io/hawkridge-pet-food-dispenser-level-sensing/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=orbitclock-iot-environmental-clock">Pet Food Dispenser with Level Light Bar (ESP32) - remix</a></li><li><a href="https://toolknox.github.io/hawkridge-stack-chan-sg90-m5stack-core2-robot/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=orbitclock-iot-environmental-clock">Stack-chan SG90 Desktop Robot for M5Stack Core2</a></li></ul></section>
+        <footer>This page is generated from the project Bill of Material data. Links may be affiliate links and help fund future builds.</footer>
+  </main>
+</body>
+</html>

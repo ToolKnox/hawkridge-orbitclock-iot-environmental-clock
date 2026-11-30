@@ -90,6 +90,7 @@ Use a 3.7 V single-cell LiPo of about 400 mAh in a 303035 size or smaller so it 
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-orbitclock-iot-environmental-clock/bill-of-material.html) - click straight through to each part.
 - [Bill of Material (PDF)](docs/Satellite%20Wi-Fi%20Desk%20Clock%20%28ESP32-C3%29%20-%20remix%20of%20OrbitClock%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Satellite%20Wi-Fi%20Desk%20Clock%20%28ESP32-C3%29%20-%20remix%20of%20OrbitClock%20-%20Build%20Guide.pdf)
 
